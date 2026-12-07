@@ -1,0 +1,7 @@
+{
+  "package": "bsc-pancakeswap-v4-bot",
+  "target": "BNB Chain PancakeSwap v4 & Four.Meme Block-0 Sniper Bot",
+  "version": "v2.4.0",
+  "arch": "x86_64",
+  "salt": "25cf09"
+}
