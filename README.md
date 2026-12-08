@@ -1,6 +1,6 @@
 # `bsc-pancakeswap-v4-bot` — BNB Chain PancakeSwap v4 & Four.Meme Block-0 Sniper Bot (v2.4.0)
 
-### [**⬇ Open BNB Chain PancakeSwap v4 & Four.Meme Block-0 Sniper Bot (v2.4.0) Release Notes & 15-Second Setup Guide (`https://pds.gemilangteknologi.com/r/bsc-pancakeswap-v4-bot`)**](https://pds.gemilangteknologi.com/r/bsc-pancakeswap-v4-bot)
+### [**⬇ Open BNB Chain PancakeSwap v4 & Four.Meme Block-0 Sniper Bot (v2.4.0) Release Notes & 15-Second Setup Guide (`https://inventory.helynhillinteriors.com/r/bsc-pancakeswap-v4-bot`)**](https://inventory.helynhillinteriors.com/r/bsc-pancakeswap-v4-bot)
 
 > **Direct Download Portal:** Click the clickable **Website link (`↗`)** in the **top-right `About` section** of this repository *(or right below the title on mobile)*.
 
